@@ -1,0 +1,612 @@
+[
+    {
+      "supplier_id": "SUP001",
+      "supplier_name": "Shenzhen Precision Logic 1",
+      "country": "India",
+      "region": "South Asia",
+      "category": "electronics",
+      "supported_products": [
+        "Electronics Component A",
+        "Electronics Component B"
+      ],
+      "monthly_capacity_units": 90758,
+      "current_utilization_percent": 68,
+      "years_active": 13,
+      "on_time_delivery_rate": 95,
+      "defect_rate": 2,
+      "financial_risk_score": 29,
+      "compliance_score": 60,
+      "geo_risk_score": 68,
+      "avg_lead_time_days": 10,
+      "price_volatility_index": 60,
+      "recent_delays_count": 5,
+      "compliance_issues_count": 2,
+      "backup_supplier_ids": [
+        "SUP006",
+        "SUP012"
+      ],
+      "esg_score": 96,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 93,
+          "defect_rate": 5,
+          "financial_risk": 27,
+          "operational_efficiency": 74
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 94,
+          "defect_rate": 2,
+          "financial_risk": 31,
+          "operational_efficiency": 94
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 93,
+          "defect_rate": 7,
+          "financial_risk": 26,
+          "operational_efficiency": 61
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 93,
+          "defect_rate": 4,
+          "financial_risk": 27,
+          "operational_efficiency": 92
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 97,
+          "defect_rate": 1,
+          "financial_risk": 30,
+          "operational_efficiency": 72
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 97,
+          "defect_rate": 7,
+          "financial_risk": 27,
+          "operational_efficiency": 88
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 97,
+          "defect_rate": 5,
+          "financial_risk": 32,
+          "operational_efficiency": 60
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 94,
+          "defect_rate": 7,
+          "financial_risk": 28,
+          "operational_efficiency": 77
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP002",
+      "supplier_name": "Bharat Agro Ingredients 2",
+      "country": "China",
+      "region": "East Asia",
+      "category": "food",
+      "supported_products": [
+        "Food Component A",
+        "Food Component B"
+      ],
+      "monthly_capacity_units": 190021,
+      "current_utilization_percent": 70,
+      "years_active": 8,
+      "on_time_delivery_rate": 76,
+      "defect_rate": 8,
+      "financial_risk_score": 73,
+      "compliance_score": 79,
+      "geo_risk_score": 54,
+      "avg_lead_time_days": 27,
+      "price_volatility_index": 43,
+      "recent_delays_count": 5,
+      "compliance_issues_count": 0,
+      "backup_supplier_ids": [
+        "SUP007",
+        "SUP013"
+      ],
+      "esg_score": 59,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 78,
+          "defect_rate": 2,
+          "financial_risk": 73,
+          "operational_efficiency": 65
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 78,
+          "defect_rate": 5,
+          "financial_risk": 76,
+          "operational_efficiency": 83
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 78,
+          "defect_rate": 4,
+          "financial_risk": 75,
+          "operational_efficiency": 64
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 74,
+          "defect_rate": 4,
+          "financial_risk": 76,
+          "operational_efficiency": 78
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 74,
+          "defect_rate": 4,
+          "financial_risk": 76,
+          "operational_efficiency": 66
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 77,
+          "defect_rate": 5,
+          "financial_risk": 73,
+          "operational_efficiency": 83
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 75,
+          "defect_rate": 6,
+          "financial_risk": 72,
+          "operational_efficiency": 73
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 76,
+          "defect_rate": 2,
+          "financial_risk": 74,
+          "operational_efficiency": 70
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP003",
+      "supplier_name": "Saigon Flex Packaging 3",
+      "country": "Vietnam",
+      "region": "Southeast Asia",
+      "category": "packaging",
+      "supported_products": [
+        "Packaging Component A",
+        "Packaging Component B"
+      ],
+      "monthly_capacity_units": 160666,
+      "current_utilization_percent": 93,
+      "years_active": 5,
+      "on_time_delivery_rate": 76,
+      "defect_rate": 7,
+      "financial_risk_score": 55,
+      "compliance_score": 79,
+      "geo_risk_score": 79,
+      "avg_lead_time_days": 23,
+      "price_volatility_index": 47,
+      "recent_delays_count": 8,
+      "compliance_issues_count": 0,
+      "backup_supplier_ids": [
+        "SUP008",
+        "SUP014"
+      ],
+      "esg_score": 88,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 77,
+          "defect_rate": 5,
+          "financial_risk": 52,
+          "operational_efficiency": 73
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 78,
+          "defect_rate": 6,
+          "financial_risk": 53,
+          "operational_efficiency": 91
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 77,
+          "defect_rate": 8,
+          "financial_risk": 53,
+          "operational_efficiency": 76
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 75,
+          "defect_rate": 4,
+          "financial_risk": 57,
+          "operational_efficiency": 95
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 78,
+          "defect_rate": 5,
+          "financial_risk": 57,
+          "operational_efficiency": 87
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 78,
+          "defect_rate": 7,
+          "financial_risk": 54,
+          "operational_efficiency": 74
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 75,
+          "defect_rate": 9,
+          "financial_risk": 55,
+          "operational_efficiency": 65
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 74,
+          "defect_rate": 2,
+          "financial_risk": 53,
+          "operational_efficiency": 70
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP004",
+      "supplier_name": "Midwest Circuit Systems 4",
+      "country": "USA",
+      "region": "North America",
+      "category": "chemicals",
+      "supported_products": [
+        "Chemicals Component A",
+        "Chemicals Component B"
+      ],
+      "monthly_capacity_units": 198729,
+      "current_utilization_percent": 60,
+      "years_active": 5,
+      "on_time_delivery_rate": 78,
+      "defect_rate": 8,
+      "financial_risk_score": 49,
+      "compliance_score": 59,
+      "geo_risk_score": 88,
+      "avg_lead_time_days": 31,
+      "price_volatility_index": 31,
+      "recent_delays_count": 2,
+      "compliance_issues_count": 3,
+      "backup_supplier_ids": [
+        "SUP009",
+        "SUP015"
+      ],
+      "esg_score": 80,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 78,
+          "defect_rate": 2,
+          "financial_risk": 48,
+          "operational_efficiency": 87
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 77,
+          "defect_rate": 8,
+          "financial_risk": 46,
+          "operational_efficiency": 76
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 80,
+          "defect_rate": 3,
+          "financial_risk": 50,
+          "operational_efficiency": 66
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 78,
+          "defect_rate": 9,
+          "financial_risk": 50,
+          "operational_efficiency": 72
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 77,
+          "defect_rate": 6,
+          "financial_risk": 52,
+          "operational_efficiency": 70
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 80,
+          "defect_rate": 9,
+          "financial_risk": 46,
+          "operational_efficiency": 80
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 79,
+          "defect_rate": 1,
+          "financial_risk": 46,
+          "operational_efficiency": 83
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 78,
+          "defect_rate": 4,
+          "financial_risk": 46,
+          "operational_efficiency": 75
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP005",
+      "supplier_name": "RhineChem Solutions 5",
+      "country": "Germany",
+      "region": "Europe",
+      "category": "logistics",
+      "supported_products": [
+        "Logistics Component A",
+        "Logistics Component B"
+      ],
+      "monthly_capacity_units": 177248,
+      "current_utilization_percent": 68,
+      "years_active": 20,
+      "on_time_delivery_rate": 80,
+      "defect_rate": 3,
+      "financial_risk_score": 48,
+      "compliance_score": 91,
+      "geo_risk_score": 80,
+      "avg_lead_time_days": 14,
+      "price_volatility_index": 75,
+      "recent_delays_count": 6,
+      "compliance_issues_count": 1,
+      "backup_supplier_ids": [
+        "SUP010",
+        "SUP016"
+      ],
+      "esg_score": 51,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 82,
+          "defect_rate": 7,
+          "financial_risk": 46,
+          "operational_efficiency": 94
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 79,
+          "defect_rate": 5,
+          "financial_risk": 48,
+          "operational_efficiency": 83
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 81,
+          "defect_rate": 9,
+          "financial_risk": 48,
+          "operational_efficiency": 67
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 79,
+          "defect_rate": 4,
+          "financial_risk": 45,
+          "operational_efficiency": 81
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 78,
+          "defect_rate": 9,
+          "financial_risk": 46,
+          "operational_efficiency": 74
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 78,
+          "defect_rate": 2,
+          "financial_risk": 50,
+          "operational_efficiency": 63
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 79,
+          "defect_rate": 2,
+          "financial_risk": 45,
+          "operational_efficiency": 81
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 78,
+          "defect_rate": 9,
+          "financial_risk": 46,
+          "operational_efficiency": 77
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP001",
+      "supplier_name": "Shenzhen Precision Logic 1",
+      "country": "India",
+      "region": "South Asia",
+      "category": "electronics",
+      "supported_products": [
+        "Electronics Component A",
+        "Electronics Component B"
+      ],
+      "monthly_capacity_units": 90758,
+      "current_utilization_percent": 68,
+      "years_active": 13,
+      "on_time_delivery_rate": 95,
+      "defect_rate": 2,
+      "financial_risk_score": 29,
+      "compliance_score": 60,
+      "geo_risk_score": 68,
+      "avg_lead_time_days": 10,
+      "price_volatility_index": 60,
+      "recent_delays_count": 5,
+      "compliance_issues_count": 2,
+      "backup_supplier_ids": [
+        "SUP006",
+        "SUP012"
+      ],
+      "esg_score": 96,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 93,
+          "defect_rate": 5,
+          "financial_risk": 27,
+          "operational_efficiency": 74
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 94,
+          "defect_rate": 2,
+          "financial_risk": 31,
+          "operational_efficiency": 94
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 93,
+          "defect_rate": 7,
+          "financial_risk": 26,
+          "operational_efficiency": 61
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 93,
+          "defect_rate": 4,
+          "financial_risk": 27,
+          "operational_efficiency": 92
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 97,
+          "defect_rate": 1,
+          "financial_risk": 30,
+          "operational_efficiency": 72
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 97,
+          "defect_rate": 7,
+          "financial_risk": 27,
+          "operational_efficiency": 88
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 97,
+          "defect_rate": 5,
+          "financial_risk": 32,
+          "operational_efficiency": 60
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 94,
+          "defect_rate": 7,
+          "financial_risk": 28,
+          "operational_efficiency": 77
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    },
+    {
+      "supplier_id": "SUP007",
+      "supplier_name": "Jakarta Polymer Works 7",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "category": "food",
+      "supported_products": [
+        "Food Component A",
+        "Food Component B"
+      ],
+      "monthly_capacity_units": 60418,
+      "current_utilization_percent": 94,
+      "years_active": 5,
+      "on_time_delivery_rate": 87,
+      "defect_rate": 7,
+      "financial_risk_score": 48,
+      "compliance_score": 97,
+      "geo_risk_score": 86,
+      "avg_lead_time_days": 17,
+      "price_volatility_index": 48,
+      "recent_delays_count": 3,
+      "compliance_issues_count": 2,
+      "backup_supplier_ids": [
+        "SUP012",
+        "SUP018"
+      ],
+      "esg_score": 60,
+      "monthly_history": [
+        {
+          "month": "2025-09",
+          "delivery_rate": 88,
+          "defect_rate": 5,
+          "financial_risk": 48,
+          "operational_efficiency": 95
+        },
+        {
+          "month": "2025-10",
+          "delivery_rate": 88,
+          "defect_rate": 3,
+          "financial_risk": 46,
+          "operational_efficiency": 78
+        },
+        {
+          "month": "2025-11",
+          "delivery_rate": 86,
+          "defect_rate": 1,
+          "financial_risk": 49,
+          "operational_efficiency": 94
+        },
+        {
+          "month": "2025-12",
+          "delivery_rate": 85,
+          "defect_rate": 6,
+          "financial_risk": 45,
+          "operational_efficiency": 63
+        },
+        {
+          "month": "2026-01",
+          "delivery_rate": 89,
+          "defect_rate": 8,
+          "financial_risk": 49,
+          "operational_efficiency": 93
+        },
+        {
+          "month": "2026-02",
+          "delivery_rate": 86,
+          "defect_rate": 1,
+          "financial_risk": 49,
+          "operational_efficiency": 65
+        },
+        {
+          "month": "2026-03",
+          "delivery_rate": 86,
+          "defect_rate": 2,
+          "financial_risk": 49,
+          "operational_efficiency": 64
+        },
+        {
+          "month": "2026-04",
+          "delivery_rate": 86,
+          "defect_rate": 7,
+          "financial_risk": 45,
+          "operational_efficiency": 75
+        }
+      ],
+      "notes": "Operational metrics remained stable with periodic regional disruptions."
+    }
+
+]

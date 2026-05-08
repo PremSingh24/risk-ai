@@ -1,0 +1,908 @@
+[
+    {
+      "product_id": "PROD001",
+      "product_name": "CPG Product 1",
+      "category": "food",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 3868,
+      "reorder_level": 2403,
+      "max_capacity": 12696,
+      "unit_cost": 10.35,
+      "demand_forecast_next_30_days": 2493,
+      "criticality_level": "medium",
+      "stockout_risk": 18,
+      "seasonal_demand_multiplier": 1.5,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP007",
+          "allocation_percent": 12
+        },
+        {
+          "supplier_id": "SUP038",
+          "allocation_percent": 32
+        },
+        {
+          "supplier_id": "SUP022",
+          "allocation_percent": 44
+        },
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 12
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD002",
+      "product_name": "CPG Product 2",
+      "category": "beverages",
+      "warehouse_location": "Mumbai",
+      "stock_quantity": 1686,
+      "reorder_level": 1792,
+      "max_capacity": 14646,
+      "unit_cost": 7.24,
+      "demand_forecast_next_30_days": 4262,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 42,
+      "seasonal_demand_multiplier": 0.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP019",
+          "allocation_percent": 15
+        },
+        {
+          "supplier_id": "SUP013",
+          "allocation_percent": 85
+        }
+      ],
+      "last_updated": "2026-05-04"
+    },
+    {
+      "product_id": "PROD003",
+      "product_name": "CPG Product 3",
+      "category": "electronics",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 8159,
+      "reorder_level": 2138,
+      "max_capacity": 13089,
+      "unit_cost": 9.64,
+      "demand_forecast_next_30_days": 8835,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 53,
+      "seasonal_demand_multiplier": 1.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP023",
+          "allocation_percent": 44
+        },
+        {
+          "supplier_id": "SUP004",
+          "allocation_percent": 17
+        },
+        {
+          "supplier_id": "SUP022",
+          "allocation_percent": 39
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD004",
+      "product_name": "CPG Product 4",
+      "category": "packaging",
+      "warehouse_location": "Delhi",
+      "stock_quantity": 8055,
+      "reorder_level": 2967,
+      "max_capacity": 13736,
+      "unit_cost": 4.84,
+      "demand_forecast_next_30_days": 3406,
+      "criticality_level": "high",
+      "stockout_risk": 23,
+      "seasonal_demand_multiplier": 0.9,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP032",
+          "allocation_percent": 61
+        },
+        {
+          "supplier_id": "SUP024",
+          "allocation_percent": 11
+        },
+        {
+          "supplier_id": "SUP034",
+          "allocation_percent": 16
+        },
+        {
+          "supplier_id": "SUP018",
+          "allocation_percent": 12
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD005",
+      "product_name": "CPG Product 5",
+      "category": "personal_care",
+      "warehouse_location": "Chennai",
+      "stock_quantity": 6759,
+      "reorder_level": 2331,
+      "max_capacity": 7346,
+      "unit_cost": 14.95,
+      "demand_forecast_next_30_days": 8467,
+      "criticality_level": "high",
+      "stockout_risk": 88,
+      "seasonal_demand_multiplier": 1.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP029",
+          "allocation_percent": 31
+        },
+        {
+          "supplier_id": "SUP039",
+          "allocation_percent": 54
+        },
+        {
+          "supplier_id": "SUP028",
+          "allocation_percent": 15
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD006",
+      "product_name": "CPG Product 6",
+      "category": "food",
+      "warehouse_location": "Delhi",
+      "stock_quantity": 3339,
+      "reorder_level": 2988,
+      "max_capacity": 12554,
+      "unit_cost": 15.95,
+      "demand_forecast_next_30_days": 1285,
+      "criticality_level": "medium",
+      "stockout_risk": 18,
+      "seasonal_demand_multiplier": 1.0,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP004",
+          "allocation_percent": 42
+        },
+        {
+          "supplier_id": "SUP005",
+          "allocation_percent": 35
+        },
+        {
+          "supplier_id": "SUP026",
+          "allocation_percent": 11
+        },
+        {
+          "supplier_id": "SUP024",
+          "allocation_percent": 12
+        }
+      ],
+      "last_updated": "2026-05-06"
+    },
+    {
+      "product_id": "PROD007",
+      "product_name": "CPG Product 7",
+      "category": "beverages",
+      "warehouse_location": "Chennai",
+      "stock_quantity": 7077,
+      "reorder_level": 2023,
+      "max_capacity": 10636,
+      "unit_cost": 15.62,
+      "demand_forecast_next_30_days": 5701,
+      "criticality_level": "medium",
+      "stockout_risk": 77,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP025",
+          "allocation_percent": 29
+        },
+        {
+          "supplier_id": "SUP037",
+          "allocation_percent": 53
+        },
+        {
+          "supplier_id": "SUP003",
+          "allocation_percent": 18
+        }
+      ],
+      "last_updated": "2026-05-06"
+    },
+    {
+      "product_id": "PROD008",
+      "product_name": "CPG Product 8",
+      "category": "electronics",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 7340,
+      "reorder_level": 2800,
+      "max_capacity": 7964,
+      "unit_cost": 6.34,
+      "demand_forecast_next_30_days": 3132,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 37,
+      "seasonal_demand_multiplier": 1.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP018",
+          "allocation_percent": 57
+        },
+        {
+          "supplier_id": "SUP016",
+          "allocation_percent": 12
+        },
+        {
+          "supplier_id": "SUP008",
+          "allocation_percent": 17
+        },
+        {
+          "supplier_id": "SUP002",
+          "allocation_percent": 14
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD009",
+      "product_name": "CPG Product 9",
+      "category": "packaging",
+      "warehouse_location": "Mumbai",
+      "stock_quantity": 8292,
+      "reorder_level": 859,
+      "max_capacity": 13639,
+      "unit_cost": 14.12,
+      "demand_forecast_next_30_days": 7926,
+      "criticality_level": "high",
+      "stockout_risk": 95,
+      "seasonal_demand_multiplier": 1.1,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP032",
+          "allocation_percent": 64
+        },
+        {
+          "supplier_id": "SUP013",
+          "allocation_percent": 10
+        },
+        {
+          "supplier_id": "SUP008",
+          "allocation_percent": 13
+        },
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 13
+        }
+      ],
+      "last_updated": "2026-05-02"
+    },
+    {
+      "product_id": "PROD010",
+      "product_name": "CPG Product 10",
+      "category": "personal_care",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 4673,
+      "reorder_level": 997,
+      "max_capacity": 8646,
+      "unit_cost": 16.15,
+      "demand_forecast_next_30_days": 2939,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 13,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP035",
+          "allocation_percent": 55
+        },
+        {
+          "supplier_id": "SUP019",
+          "allocation_percent": 15
+        },
+        {
+          "supplier_id": "SUP020",
+          "allocation_percent": 15
+        },
+        {
+          "supplier_id": "SUP011",
+          "allocation_percent": 15
+        }
+      ],
+      "last_updated": "2026-05-06"
+    },
+    {
+      "product_id": "PROD011",
+      "product_name": "CPG Product 11",
+      "category": "food",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 7523,
+      "reorder_level": 2460,
+      "max_capacity": 11306,
+      "unit_cost": 9.1,
+      "demand_forecast_next_30_days": 4354,
+      "criticality_level": "low",
+      "stockout_risk": 26,
+      "seasonal_demand_multiplier": 1.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP036",
+          "allocation_percent": 21
+        },
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 14
+        },
+        {
+          "supplier_id": "SUP040",
+          "allocation_percent": 65
+        }
+      ],
+      "last_updated": "2026-05-02"
+    },
+    {
+      "product_id": "PROD012",
+      "product_name": "CPG Product 12",
+      "category": "beverages",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 3981,
+      "reorder_level": 1028,
+      "max_capacity": 10544,
+      "unit_cost": 10.8,
+      "demand_forecast_next_30_days": 8112,
+      "criticality_level": "low",
+      "stockout_risk": 25,
+      "seasonal_demand_multiplier": 1.3,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP030",
+          "allocation_percent": 26
+        },
+        {
+          "supplier_id": "SUP034",
+          "allocation_percent": 63
+        },
+        {
+          "supplier_id": "SUP023",
+          "allocation_percent": 11
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD013",
+      "product_name": "CPG Product 13",
+      "category": "electronics",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 9501,
+      "reorder_level": 1663,
+      "max_capacity": 13929,
+      "unit_cost": 2.96,
+      "demand_forecast_next_30_days": 2608,
+      "criticality_level": "high",
+      "stockout_risk": 26,
+      "seasonal_demand_multiplier": 1.4,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP011",
+          "allocation_percent": 38
+        },
+        {
+          "supplier_id": "SUP021",
+          "allocation_percent": 62
+        }
+      ],
+      "last_updated": "2026-05-02"
+    },
+    {
+      "product_id": "PROD014",
+      "product_name": "CPG Product 14",
+      "category": "packaging",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 1674,
+      "reorder_level": 616,
+      "max_capacity": 7665,
+      "unit_cost": 2.34,
+      "demand_forecast_next_30_days": 6254,
+      "criticality_level": "high",
+      "stockout_risk": 93,
+      "seasonal_demand_multiplier": 1.0,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP011",
+          "allocation_percent": 56
+        },
+        {
+          "supplier_id": "SUP038",
+          "allocation_percent": 24
+        },
+        {
+          "supplier_id": "SUP010",
+          "allocation_percent": 10
+        },
+        {
+          "supplier_id": "SUP040",
+          "allocation_percent": 10
+        }
+      ],
+      "last_updated": "2026-05-07"
+    },
+    {
+      "product_id": "PROD015",
+      "product_name": "CPG Product 15",
+      "category": "personal_care",
+      "warehouse_location": "Mumbai",
+      "stock_quantity": 7653,
+      "reorder_level": 1718,
+      "max_capacity": 10715,
+      "unit_cost": 2.85,
+      "demand_forecast_next_30_days": 1490,
+      "criticality_level": "medium",
+      "stockout_risk": 66,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP002",
+          "allocation_percent": 51
+        },
+        {
+          "supplier_id": "SUP032",
+          "allocation_percent": 19
+        },
+        {
+          "supplier_id": "SUP035",
+          "allocation_percent": 17
+        },
+        {
+          "supplier_id": "SUP019",
+          "allocation_percent": 13
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD016",
+      "product_name": "CPG Product 16",
+      "category": "food",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 6231,
+      "reorder_level": 1914,
+      "max_capacity": 14990,
+      "unit_cost": 8.88,
+      "demand_forecast_next_30_days": 7231,
+      "criticality_level": "high",
+      "stockout_risk": 75,
+      "seasonal_demand_multiplier": 1.4,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP022",
+          "allocation_percent": 28
+        },
+        {
+          "supplier_id": "SUP039",
+          "allocation_percent": 72
+        }
+      ],
+      "last_updated": "2026-05-06"
+    },
+    {
+      "product_id": "PROD017",
+      "product_name": "CPG Product 17",
+      "category": "beverages",
+      "warehouse_location": "Chennai",
+      "stock_quantity": 5061,
+      "reorder_level": 1077,
+      "max_capacity": 7793,
+      "unit_cost": 2.44,
+      "demand_forecast_next_30_days": 8744,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 88,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP030",
+          "allocation_percent": 44
+        },
+        {
+          "supplier_id": "SUP008",
+          "allocation_percent": 56
+        }
+      ],
+      "last_updated": "2026-05-03"
+    },
+    {
+      "product_id": "PROD018",
+      "product_name": "CPG Product 18",
+      "category": "electronics",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 8648,
+      "reorder_level": 2542,
+      "max_capacity": 14201,
+      "unit_cost": 7.21,
+      "demand_forecast_next_30_days": 1189,
+      "criticality_level": "low",
+      "stockout_risk": 60,
+      "seasonal_demand_multiplier": 1.3,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP037",
+          "allocation_percent": 30
+        },
+        {
+          "supplier_id": "SUP021",
+          "allocation_percent": 41
+        },
+        {
+          "supplier_id": "SUP013",
+          "allocation_percent": 29
+        }
+      ],
+      "last_updated": "2026-05-04"
+    },
+    {
+      "product_id": "PROD019",
+      "product_name": "CPG Product 19",
+      "category": "packaging",
+      "warehouse_location": "Delhi",
+      "stock_quantity": 5609,
+      "reorder_level": 2527,
+      "max_capacity": 11894,
+      "unit_cost": 17.82,
+      "demand_forecast_next_30_days": 6359,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 46,
+      "seasonal_demand_multiplier": 1.3,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP038",
+          "allocation_percent": 16
+        },
+        {
+          "supplier_id": "SUP023",
+          "allocation_percent": 84
+        }
+      ],
+      "last_updated": "2026-05-02"
+    },
+    {
+      "product_id": "PROD020",
+      "product_name": "CPG Product 20",
+      "category": "personal_care",
+      "warehouse_location": "Delhi",
+      "stock_quantity": 7563,
+      "reorder_level": 709,
+      "max_capacity": 11671,
+      "unit_cost": 11.89,
+      "demand_forecast_next_30_days": 3969,
+      "criticality_level": "high",
+      "stockout_risk": 19,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 61
+        },
+        {
+          "supplier_id": "SUP017",
+          "allocation_percent": 21
+        },
+        {
+          "supplier_id": "SUP024",
+          "allocation_percent": 18
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD021",
+      "product_name": "CPG Product 21",
+      "category": "food",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 6990,
+      "reorder_level": 1090,
+      "max_capacity": 8630,
+      "unit_cost": 12.65,
+      "demand_forecast_next_30_days": 4288,
+      "criticality_level": "low",
+      "stockout_risk": 15,
+      "seasonal_demand_multiplier": 0.8,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP018",
+          "allocation_percent": 16
+        },
+        {
+          "supplier_id": "SUP040",
+          "allocation_percent": 35
+        },
+        {
+          "supplier_id": "SUP008",
+          "allocation_percent": 21
+        },
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 28
+        }
+      ],
+      "last_updated": "2026-05-06"
+    },
+    {
+      "product_id": "PROD022",
+      "product_name": "CPG Product 22",
+      "category": "beverages",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 6218,
+      "reorder_level": 1165,
+      "max_capacity": 10219,
+      "unit_cost": 19.83,
+      "demand_forecast_next_30_days": 7056,
+      "criticality_level": "high",
+      "stockout_risk": 85,
+      "seasonal_demand_multiplier": 1.1,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP034",
+          "allocation_percent": 75
+        },
+        {
+          "supplier_id": "SUP030",
+          "allocation_percent": 11
+        },
+        {
+          "supplier_id": "SUP010",
+          "allocation_percent": 14
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD023",
+      "product_name": "CPG Product 23",
+      "category": "electronics",
+      "warehouse_location": "Chennai",
+      "stock_quantity": 6040,
+      "reorder_level": 609,
+      "max_capacity": 11889,
+      "unit_cost": 10.28,
+      "demand_forecast_next_30_days": 8922,
+      "criticality_level": "medium",
+      "stockout_risk": 16,
+      "seasonal_demand_multiplier": 1.4,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP037",
+          "allocation_percent": 33
+        },
+        {
+          "supplier_id": "SUP020",
+          "allocation_percent": 31
+        },
+        {
+          "supplier_id": "SUP031",
+          "allocation_percent": 13
+        },
+        {
+          "supplier_id": "SUP002",
+          "allocation_percent": 23
+        }
+      ],
+      "last_updated": "2026-05-03"
+    },
+    {
+      "product_id": "PROD024",
+      "product_name": "CPG Product 24",
+      "category": "packaging",
+      "warehouse_location": "Delhi",
+      "stock_quantity": 4125,
+      "reorder_level": 577,
+      "max_capacity": 10612,
+      "unit_cost": 7.3,
+      "demand_forecast_next_30_days": 2240,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 36,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP040",
+          "allocation_percent": 12
+        },
+        {
+          "supplier_id": "SUP025",
+          "allocation_percent": 46
+        },
+        {
+          "supplier_id": "SUP010",
+          "allocation_percent": 32
+        },
+        {
+          "supplier_id": "SUP016",
+          "allocation_percent": 10
+        }
+      ],
+      "last_updated": "2026-05-08"
+    },
+    {
+      "product_id": "PROD025",
+      "product_name": "CPG Product 25",
+      "category": "personal_care",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 7173,
+      "reorder_level": 1785,
+      "max_capacity": 14837,
+      "unit_cost": 4.7,
+      "demand_forecast_next_30_days": 8472,
+      "criticality_level": "high",
+      "stockout_risk": 79,
+      "seasonal_demand_multiplier": 1.2,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP004",
+          "allocation_percent": 45
+        },
+        {
+          "supplier_id": "SUP009",
+          "allocation_percent": 20
+        },
+        {
+          "supplier_id": "SUP034",
+          "allocation_percent": 25
+        },
+        {
+          "supplier_id": "SUP014",
+          "allocation_percent": 10
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD026",
+      "product_name": "CPG Product 26",
+      "category": "food",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 5735,
+      "reorder_level": 1349,
+      "max_capacity": 12654,
+      "unit_cost": 14.54,
+      "demand_forecast_next_30_days": 3597,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 54,
+      "seasonal_demand_multiplier": 1.4,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP031",
+          "allocation_percent": 45
+        },
+        {
+          "supplier_id": "SUP013",
+          "allocation_percent": 19
+        },
+        {
+          "supplier_id": "SUP016",
+          "allocation_percent": 17
+        },
+        {
+          "supplier_id": "SUP018",
+          "allocation_percent": 19
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD027",
+      "product_name": "CPG Product 27",
+      "category": "beverages",
+      "warehouse_location": "Bangalore",
+      "stock_quantity": 3399,
+      "reorder_level": 1689,
+      "max_capacity": 7344,
+      "unit_cost": 6.82,
+      "demand_forecast_next_30_days": 6850,
+      "criticality_level": "low",
+      "stockout_risk": 54,
+      "seasonal_demand_multiplier": 1.7,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP008",
+          "allocation_percent": 58
+        },
+        {
+          "supplier_id": "SUP037",
+          "allocation_percent": 22
+        },
+        {
+          "supplier_id": "SUP035",
+          "allocation_percent": 20
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD028",
+      "product_name": "CPG Product 28",
+      "category": "electronics",
+      "warehouse_location": "Mumbai",
+      "stock_quantity": 2789,
+      "reorder_level": 2903,
+      "max_capacity": 8960,
+      "unit_cost": 5.99,
+      "demand_forecast_next_30_days": 6487,
+      "criticality_level": "medium",
+      "stockout_risk": 91,
+      "seasonal_demand_multiplier": 1.0,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP031",
+          "allocation_percent": 27
+        },
+        {
+          "supplier_id": "SUP014",
+          "allocation_percent": 45
+        },
+        {
+          "supplier_id": "SUP013",
+          "allocation_percent": 14
+        },
+        {
+          "supplier_id": "SUP035",
+          "allocation_percent": 14
+        }
+      ],
+      "last_updated": "2026-05-02"
+    },
+    {
+      "product_id": "PROD029",
+      "product_name": "CPG Product 29",
+      "category": "packaging",
+      "warehouse_location": "Kolkata",
+      "stock_quantity": 3587,
+      "reorder_level": 2166,
+      "max_capacity": 12348,
+      "unit_cost": 18.8,
+      "demand_forecast_next_30_days": 8195,
+      "criticality_level": "mission_critical",
+      "stockout_risk": 71,
+      "seasonal_demand_multiplier": 1.5,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP022",
+          "allocation_percent": 27
+        },
+        {
+          "supplier_id": "SUP031",
+          "allocation_percent": 10
+        },
+        {
+          "supplier_id": "SUP007",
+          "allocation_percent": 63
+        }
+      ],
+      "last_updated": "2026-05-05"
+    },
+    {
+      "product_id": "PROD030",
+      "product_name": "CPG Product 30",
+      "category": "personal_care",
+      "warehouse_location": "Hyderabad",
+      "stock_quantity": 1611,
+      "reorder_level": 1217,
+      "max_capacity": 10423,
+      "unit_cost": 17.82,
+      "demand_forecast_next_30_days": 2440,
+      "criticality_level": "low",
+      "stockout_risk": 60,
+      "seasonal_demand_multiplier": 1.6,
+      "supplier_allocations": [
+        {
+          "supplier_id": "SUP019",
+          "allocation_percent": 39
+        },
+        {
+          "supplier_id": "SUP004",
+          "allocation_percent": 44
+        },
+        {
+          "supplier_id": "SUP006",
+          "allocation_percent": 17
+        }
+      ],
+      "last_updated": "2026-05-03"
+    }
+  ]

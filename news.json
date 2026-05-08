@@ -1,0 +1,1019 @@
+[
+    {
+      "news_id": "NEWS001",
+      "headline": "Supply chain update impacts regional operations 1",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "labor",
+      "sentiment": "neutral",
+      "sentiment_score": 0.09,
+      "severity_score": 87,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP001"
+      ],
+      "published_date": "2026-04-30",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS002",
+      "headline": "Supply chain update impacts regional operations 2",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.09,
+      "severity_score": 69,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP035",
+        "SUP034",
+        "SUP032"
+      ],
+      "published_date": "2026-04-07",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS003",
+      "headline": "Supply chain update impacts regional operations 3",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "geopolitical",
+      "sentiment": "negative",
+      "sentiment_score": -0.68,
+      "severity_score": 53,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP017",
+        "SUP012"
+      ],
+      "published_date": "2026-04-19",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS004",
+      "headline": "Supply chain update impacts regional operations 4",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "weather",
+      "sentiment": "positive",
+      "sentiment_score": 0.22,
+      "severity_score": 61,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP026",
+        "SUP028",
+        "SUP033"
+      ],
+      "published_date": "2026-04-06",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS005",
+      "headline": "Supply chain update impacts regional operations 5",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "financial",
+      "sentiment": "negative",
+      "sentiment_score": -0.35,
+      "severity_score": 40,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP001"
+      ],
+      "published_date": "2026-04-25",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS006",
+      "headline": "Supply chain update impacts regional operations 6",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "compliance",
+      "sentiment": "negative",
+      "sentiment_score": -0.4,
+      "severity_score": 98,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP037",
+        "SUP001",
+        "SUP017"
+      ],
+      "published_date": "2026-04-02",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS007",
+      "headline": "Supply chain update impacts regional operations 7",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "weather",
+      "sentiment": "negative",
+      "sentiment_score": -0.39,
+      "severity_score": 91,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP033",
+        "SUP020"
+      ],
+      "published_date": "2026-04-12",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS008",
+      "headline": "Supply chain update impacts regional operations 8",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "financial",
+      "sentiment": "positive",
+      "sentiment_score": 0.56,
+      "severity_score": 87,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP031"
+      ],
+      "published_date": "2026-04-14",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS009",
+      "headline": "Supply chain update impacts regional operations 9",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.51,
+      "severity_score": 67,
+      "region": "South America",
+      "affected_suppliers": [
+        "SUP014",
+        "SUP016",
+        "SUP039"
+      ],
+      "published_date": "2026-04-23",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS010",
+      "headline": "Supply chain update impacts regional operations 10",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "labor",
+      "sentiment": "positive",
+      "sentiment_score": 0.83,
+      "severity_score": 35,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP004"
+      ],
+      "published_date": "2026-04-18",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS011",
+      "headline": "Supply chain update impacts regional operations 11",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "labor",
+      "sentiment": "positive",
+      "sentiment_score": 0.34,
+      "severity_score": 72,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP029",
+        "SUP008",
+        "SUP014"
+      ],
+      "published_date": "2026-04-29",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS012",
+      "headline": "Supply chain update impacts regional operations 12",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "financial",
+      "sentiment": "negative",
+      "sentiment_score": -0.62,
+      "severity_score": 82,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP009",
+        "SUP033"
+      ],
+      "published_date": "2026-04-18",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS013",
+      "headline": "Supply chain update impacts regional operations 13",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "logistics",
+      "sentiment": "neutral",
+      "sentiment_score": 0.04,
+      "severity_score": 84,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP017",
+        "SUP001"
+      ],
+      "published_date": "2026-04-02",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS014",
+      "headline": "Supply chain update impacts regional operations 14",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "compliance",
+      "sentiment": "negative",
+      "sentiment_score": -0.4,
+      "severity_score": 62,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP004",
+        "SUP005",
+        "SUP031"
+      ],
+      "published_date": "2026-04-25",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS015",
+      "headline": "Supply chain update impacts regional operations 15",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "financial",
+      "sentiment": "neutral",
+      "sentiment_score": 0.03,
+      "severity_score": 58,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP024",
+        "SUP025"
+      ],
+      "published_date": "2026-04-22",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS016",
+      "headline": "Supply chain update impacts regional operations 16",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "financial",
+      "sentiment": "positive",
+      "sentiment_score": 0.31,
+      "severity_score": 77,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP008",
+        "SUP012"
+      ],
+      "published_date": "2026-04-24",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS017",
+      "headline": "Supply chain update impacts regional operations 17",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "labor",
+      "sentiment": "positive",
+      "sentiment_score": 0.51,
+      "severity_score": 58,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP030",
+        "SUP035"
+      ],
+      "published_date": "2026-04-08",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS018",
+      "headline": "Supply chain update impacts regional operations 18",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "geopolitical",
+      "sentiment": "negative",
+      "sentiment_score": -0.69,
+      "severity_score": 63,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP008"
+      ],
+      "published_date": "2026-04-25",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS019",
+      "headline": "Supply chain update impacts regional operations 19",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "financial",
+      "sentiment": "positive",
+      "sentiment_score": 0.59,
+      "severity_score": 86,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP039"
+      ],
+      "published_date": "2026-04-08",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS020",
+      "headline": "Supply chain update impacts regional operations 20",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "compliance",
+      "sentiment": "negative",
+      "sentiment_score": -0.12,
+      "severity_score": 39,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP014",
+        "SUP004",
+        "SUP009"
+      ],
+      "published_date": "2026-04-11",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS021",
+      "headline": "Supply chain update impacts regional operations 21",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "geopolitical",
+      "sentiment": "neutral",
+      "sentiment_score": 0.06,
+      "severity_score": 76,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP020"
+      ],
+      "published_date": "2026-04-14",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS022",
+      "headline": "Supply chain update impacts regional operations 22",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "weather",
+      "sentiment": "negative",
+      "sentiment_score": -0.88,
+      "severity_score": 54,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP012",
+        "SUP028",
+        "SUP036"
+      ],
+      "published_date": "2026-04-26",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS023",
+      "headline": "Supply chain update impacts regional operations 23",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "logistics",
+      "sentiment": "negative",
+      "sentiment_score": -0.39,
+      "severity_score": 78,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP010",
+        "SUP020"
+      ],
+      "published_date": "2026-04-08",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS024",
+      "headline": "Supply chain update impacts regional operations 24",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.72,
+      "severity_score": 62,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP030"
+      ],
+      "published_date": "2026-04-18",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS025",
+      "headline": "Supply chain update impacts regional operations 25",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "weather",
+      "sentiment": "positive",
+      "sentiment_score": 0.22,
+      "severity_score": 67,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP014",
+        "SUP022"
+      ],
+      "published_date": "2026-04-03",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS026",
+      "headline": "Supply chain update impacts regional operations 26",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "logistics",
+      "sentiment": "neutral",
+      "sentiment_score": -0.09,
+      "severity_score": 85,
+      "region": "South America",
+      "affected_suppliers": [
+        "SUP039",
+        "SUP003"
+      ],
+      "published_date": "2026-04-07",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS027",
+      "headline": "Supply chain update impacts regional operations 27",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "logistics",
+      "sentiment": "positive",
+      "sentiment_score": 0.74,
+      "severity_score": 25,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP020",
+        "SUP001"
+      ],
+      "published_date": "2026-04-30",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS028",
+      "headline": "Supply chain update impacts regional operations 28",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "compliance",
+      "sentiment": "neutral",
+      "sentiment_score": -0.06,
+      "severity_score": 58,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP036"
+      ],
+      "published_date": "2026-04-18",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS029",
+      "headline": "Supply chain update impacts regional operations 29",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "financial",
+      "sentiment": "negative",
+      "sentiment_score": -0.48,
+      "severity_score": 50,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP032",
+        "SUP030",
+        "SUP007"
+      ],
+      "published_date": "2026-04-12",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS030",
+      "headline": "Supply chain update impacts regional operations 30",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "compliance",
+      "sentiment": "negative",
+      "sentiment_score": -0.91,
+      "severity_score": 80,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP010"
+      ],
+      "published_date": "2026-04-19",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS031",
+      "headline": "Supply chain update impacts regional operations 31",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "logistics",
+      "sentiment": "negative",
+      "sentiment_score": -0.7,
+      "severity_score": 73,
+      "region": "South America",
+      "affected_suppliers": [
+        "SUP015",
+        "SUP025"
+      ],
+      "published_date": "2026-04-21",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS032",
+      "headline": "Supply chain update impacts regional operations 32",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "geopolitical",
+      "sentiment": "negative",
+      "sentiment_score": -0.53,
+      "severity_score": 55,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP032",
+        "SUP030"
+      ],
+      "published_date": "2026-04-05",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS033",
+      "headline": "Supply chain update impacts regional operations 33",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "geopolitical",
+      "sentiment": "negative",
+      "sentiment_score": -0.63,
+      "severity_score": 16,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP004",
+        "SUP034",
+        "SUP003"
+      ],
+      "published_date": "2026-04-14",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS034",
+      "headline": "Supply chain update impacts regional operations 34",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "financial",
+      "sentiment": "neutral",
+      "sentiment_score": 0.04,
+      "severity_score": 57,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP014"
+      ],
+      "published_date": "2026-04-20",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS035",
+      "headline": "Supply chain update impacts regional operations 35",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.32,
+      "severity_score": 62,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP001"
+      ],
+      "published_date": "2026-04-01",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS036",
+      "headline": "Supply chain update impacts regional operations 36",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "geopolitical",
+      "sentiment": "neutral",
+      "sentiment_score": 0.1,
+      "severity_score": 65,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP033"
+      ],
+      "published_date": "2026-04-04",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS037",
+      "headline": "Supply chain update impacts regional operations 37",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "weather",
+      "sentiment": "neutral",
+      "sentiment_score": -0.06,
+      "severity_score": 57,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP017",
+        "SUP023",
+        "SUP018"
+      ],
+      "published_date": "2026-04-15",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS038",
+      "headline": "Supply chain update impacts regional operations 38",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "weather",
+      "sentiment": "positive",
+      "sentiment_score": 0.98,
+      "severity_score": 93,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP020"
+      ],
+      "published_date": "2026-04-03",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS039",
+      "headline": "Supply chain update impacts regional operations 39",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "logistics",
+      "sentiment": "negative",
+      "sentiment_score": -0.25,
+      "severity_score": 20,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP004",
+        "SUP001"
+      ],
+      "published_date": "2026-04-28",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS040",
+      "headline": "Supply chain update impacts regional operations 40",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "logistics",
+      "sentiment": "neutral",
+      "sentiment_score": 0.01,
+      "severity_score": 37,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP034"
+      ],
+      "published_date": "2026-04-16",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS041",
+      "headline": "Supply chain update impacts regional operations 41",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "weather",
+      "sentiment": "positive",
+      "sentiment_score": 0.85,
+      "severity_score": 32,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP018",
+        "SUP035",
+        "SUP037"
+      ],
+      "published_date": "2026-04-01",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS042",
+      "headline": "Supply chain update impacts regional operations 42",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "labor",
+      "sentiment": "neutral",
+      "sentiment_score": 0.06,
+      "severity_score": 40,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP005",
+        "SUP020"
+      ],
+      "published_date": "2026-04-27",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS043",
+      "headline": "Supply chain update impacts regional operations 43",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "compliance",
+      "sentiment": "neutral",
+      "sentiment_score": -0.03,
+      "severity_score": 16,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP009",
+        "SUP006",
+        "SUP033"
+      ],
+      "published_date": "2026-04-14",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS044",
+      "headline": "Supply chain update impacts regional operations 44",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "geopolitical",
+      "sentiment": "positive",
+      "sentiment_score": 0.32,
+      "severity_score": 44,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP039",
+        "SUP026",
+        "SUP021"
+      ],
+      "published_date": "2026-04-16",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS045",
+      "headline": "Supply chain update impacts regional operations 45",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.11,
+      "severity_score": 94,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP028",
+        "SUP012"
+      ],
+      "published_date": "2026-04-03",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS046",
+      "headline": "Supply chain update impacts regional operations 46",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "financial",
+      "sentiment": "negative",
+      "sentiment_score": -0.6,
+      "severity_score": 91,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP005",
+        "SUP006",
+        "SUP018"
+      ],
+      "published_date": "2026-04-24",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS047",
+      "headline": "Supply chain update impacts regional operations 47",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "financial",
+      "sentiment": "negative",
+      "sentiment_score": -0.28,
+      "severity_score": 56,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP001"
+      ],
+      "published_date": "2026-04-04",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS048",
+      "headline": "Supply chain update impacts regional operations 48",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "financial",
+      "impact_type": "weather",
+      "sentiment": "positive",
+      "sentiment_score": 0.63,
+      "severity_score": 13,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP036",
+        "SUP033"
+      ],
+      "published_date": "2026-04-12",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS049",
+      "headline": "Supply chain update impacts regional operations 49",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "financial",
+      "sentiment": "positive",
+      "sentiment_score": 0.19,
+      "severity_score": 59,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP025",
+        "SUP001"
+      ],
+      "published_date": "2026-04-24",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS050",
+      "headline": "Supply chain update impacts regional operations 50",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "logistics",
+      "sentiment": "positive",
+      "sentiment_score": 0.14,
+      "severity_score": 44,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP025"
+      ],
+      "published_date": "2026-04-09",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS051",
+      "headline": "Supply chain update impacts regional operations 51",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "financial",
+      "sentiment": "positive",
+      "sentiment_score": 0.87,
+      "severity_score": 19,
+      "region": "North America",
+      "affected_suppliers": [
+        "SUP018",
+        "SUP027"
+      ],
+      "published_date": "2026-04-09",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS052",
+      "headline": "Supply chain update impacts regional operations 52",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "logistics",
+      "sentiment": "neutral",
+      "sentiment_score": 0.02,
+      "severity_score": 48,
+      "region": "South Asia",
+      "affected_suppliers": [
+        "SUP030"
+      ],
+      "published_date": "2026-04-13",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS053",
+      "headline": "Supply chain update impacts regional operations 53",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "labor",
+      "sentiment": "neutral",
+      "sentiment_score": 0.07,
+      "severity_score": 27,
+      "region": "Europe",
+      "affected_suppliers": [
+        "SUP022",
+        "SUP028"
+      ],
+      "published_date": "2026-04-11",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS054",
+      "headline": "Supply chain update impacts regional operations 54",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "geopolitical",
+      "sentiment": "neutral",
+      "sentiment_score": -0.04,
+      "severity_score": 91,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP021",
+        "SUP019"
+      ],
+      "published_date": "2026-04-19",
+      "source": "Bloomberg"
+    },
+    {
+      "news_id": "NEWS055",
+      "headline": "Supply chain update impacts regional operations 55",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "labor",
+      "impact_type": "logistics",
+      "sentiment": "negative",
+      "sentiment_score": -0.25,
+      "severity_score": 85,
+      "region": "South America",
+      "affected_suppliers": [
+        "SUP024",
+        "SUP008"
+      ],
+      "published_date": "2026-04-06",
+      "source": "Wall Street Journal"
+    },
+    {
+      "news_id": "NEWS056",
+      "headline": "Supply chain update impacts regional operations 56",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "geopolitical",
+      "sentiment": "positive",
+      "sentiment_score": 0.91,
+      "severity_score": 18,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP014",
+        "SUP029"
+      ],
+      "published_date": "2026-04-22",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS057",
+      "headline": "Supply chain update impacts regional operations 57",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "geopolitical",
+      "impact_type": "logistics",
+      "sentiment": "positive",
+      "sentiment_score": 0.27,
+      "severity_score": 64,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP017"
+      ],
+      "published_date": "2026-04-03",
+      "source": "Financial Times"
+    },
+    {
+      "news_id": "NEWS058",
+      "headline": "Supply chain update impacts regional operations 58",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "compliance",
+      "impact_type": "geopolitical",
+      "sentiment": "neutral",
+      "sentiment_score": -0.02,
+      "severity_score": 78,
+      "region": "East Asia",
+      "affected_suppliers": [
+        "SUP027",
+        "SUP035",
+        "SUP003"
+      ],
+      "published_date": "2026-04-21",
+      "source": "Reuters"
+    },
+    {
+      "news_id": "NEWS059",
+      "headline": "Supply chain update impacts regional operations 59",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "weather",
+      "impact_type": "labor",
+      "sentiment": "positive",
+      "sentiment_score": 0.54,
+      "severity_score": 92,
+      "region": "Southeast Asia",
+      "affected_suppliers": [
+        "SUP023",
+        "SUP011",
+        "SUP040"
+      ],
+      "published_date": "2026-04-25",
+      "source": "CNBC"
+    },
+    {
+      "news_id": "NEWS060",
+      "headline": "Supply chain update impacts regional operations 60",
+      "summary": "Industry analysts reported operational and logistics changes across supplier networks.",
+      "category": "logistics",
+      "impact_type": "labor",
+      "sentiment": "negative",
+      "sentiment_score": -0.79,
+      "severity_score": 76,
+      "region": "South America",
+      "affected_suppliers": [
+        "SUP017"
+      ],
+      "published_date": "2026-04-19",
+      "source": "Wall Street Journal"
+    }
+  ]

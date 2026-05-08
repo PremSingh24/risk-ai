@@ -1,0 +1,24 @@
+streamlit
+pandas
+numpy
+
+# LLM + orchestration
+openai
+tiktoken
+
+# If using Azure models via LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# Vector DB (ONLY if you still use embeddings later)
+faiss-cpu
+
+# Optional utilities
+python-dotenv
+pydantic
+
+# Visualization for dashboard
+plotly
+matplotlib

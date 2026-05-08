@@ -1,0 +1,1262 @@
+[
+    {
+      "record_id": "SENT001",
+      "supplier_id": "SUP011",
+      "platform": "Twitter",
+      "mention_volume": 3346,
+      "sentiment_score": 0.33,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "compliance",
+        "inventory",
+        "cyber"
+      ],
+      "record_date": "2026-04-25"
+    },
+    {
+      "record_id": "SENT002",
+      "supplier_id": "SUP006",
+      "platform": "Twitter",
+      "mention_volume": 108,
+      "sentiment_score": -0.53,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "pricing",
+        "forecast",
+        "delay"
+      ],
+      "record_date": "2026-04-05"
+    },
+    {
+      "record_id": "SENT003",
+      "supplier_id": "SUP034",
+      "platform": "IndustryForum",
+      "mention_volume": 176,
+      "sentiment_score": 0.19,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "delay",
+        "inventory",
+        "shipment"
+      ],
+      "record_date": "2026-04-27"
+    },
+    {
+      "record_id": "SENT004",
+      "supplier_id": "SUP028",
+      "platform": "LinkedIn",
+      "mention_volume": 4013,
+      "sentiment_score": -0.76,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "quality",
+        "forecast",
+        "pricing"
+      ],
+      "record_date": "2026-04-03"
+    },
+    {
+      "record_id": "SENT005",
+      "supplier_id": "SUP007",
+      "platform": "Twitter",
+      "mention_volume": 2666,
+      "sentiment_score": 0.46,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "inventory",
+        "shipment",
+        "quality"
+      ],
+      "record_date": "2026-04-13"
+    },
+    {
+      "record_id": "SENT006",
+      "supplier_id": "SUP009",
+      "platform": "LinkedIn",
+      "mention_volume": 660,
+      "sentiment_score": 0.55,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "compliance",
+        "inventory"
+      ],
+      "record_date": "2026-04-06"
+    },
+    {
+      "record_id": "SENT007",
+      "supplier_id": "SUP014",
+      "platform": "LinkedIn",
+      "mention_volume": 3472,
+      "sentiment_score": -0.12,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "forecast",
+        "cyber",
+        "quality"
+      ],
+      "record_date": "2026-04-03"
+    },
+    {
+      "record_id": "SENT008",
+      "supplier_id": "SUP009",
+      "platform": "Twitter",
+      "mention_volume": 4929,
+      "sentiment_score": 0.79,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "cyber",
+        "shipment",
+        "pricing"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT009",
+      "supplier_id": "SUP016",
+      "platform": "Reddit",
+      "mention_volume": 790,
+      "sentiment_score": 0.58,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "pricing",
+        "compliance",
+        "cyber"
+      ],
+      "record_date": "2026-04-20"
+    },
+    {
+      "record_id": "SENT010",
+      "supplier_id": "SUP019",
+      "platform": "Twitter",
+      "mention_volume": 2571,
+      "sentiment_score": 0.44,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "pricing",
+        "compliance",
+        "cyber"
+      ],
+      "record_date": "2026-04-17"
+    },
+    {
+      "record_id": "SENT011",
+      "supplier_id": "SUP026",
+      "platform": "Reddit",
+      "mention_volume": 547,
+      "sentiment_score": -0.62,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "pricing",
+        "forecast",
+        "cyber"
+      ],
+      "record_date": "2026-04-04"
+    },
+    {
+      "record_id": "SENT012",
+      "supplier_id": "SUP039",
+      "platform": "Twitter",
+      "mention_volume": 4427,
+      "sentiment_score": -0.52,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "shipment",
+        "cyber"
+      ],
+      "record_date": "2026-04-05"
+    },
+    {
+      "record_id": "SENT013",
+      "supplier_id": "SUP037",
+      "platform": "IndustryForum",
+      "mention_volume": 3093,
+      "sentiment_score": -0.23,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "shipment",
+        "cyber",
+        "pricing"
+      ],
+      "record_date": "2026-04-25"
+    },
+    {
+      "record_id": "SENT014",
+      "supplier_id": "SUP038",
+      "platform": "Twitter",
+      "mention_volume": 212,
+      "sentiment_score": -0.85,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "compliance",
+        "quality",
+        "delay"
+      ],
+      "record_date": "2026-04-30"
+    },
+    {
+      "record_id": "SENT015",
+      "supplier_id": "SUP026",
+      "platform": "Reddit",
+      "mention_volume": 4204,
+      "sentiment_score": -0.88,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "cyber",
+        "pricing",
+        "inventory"
+      ],
+      "record_date": "2026-04-13"
+    },
+    {
+      "record_id": "SENT016",
+      "supplier_id": "SUP035",
+      "platform": "LinkedIn",
+      "mention_volume": 2373,
+      "sentiment_score": -0.84,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "quality",
+        "shipment",
+        "delay"
+      ],
+      "record_date": "2026-04-17"
+    },
+    {
+      "record_id": "SENT017",
+      "supplier_id": "SUP010",
+      "platform": "Reddit",
+      "mention_volume": 3300,
+      "sentiment_score": 0.84,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "shipment",
+        "inventory"
+      ],
+      "record_date": "2026-04-14"
+    },
+    {
+      "record_id": "SENT018",
+      "supplier_id": "SUP016",
+      "platform": "Twitter",
+      "mention_volume": 2102,
+      "sentiment_score": 0.46,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "pricing",
+        "delay"
+      ],
+      "record_date": "2026-04-15"
+    },
+    {
+      "record_id": "SENT019",
+      "supplier_id": "SUP004",
+      "platform": "Reddit",
+      "mention_volume": 1538,
+      "sentiment_score": 0.22,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "inventory"
+      ],
+      "record_date": "2026-04-05"
+    },
+    {
+      "record_id": "SENT020",
+      "supplier_id": "SUP011",
+      "platform": "IndustryForum",
+      "mention_volume": 2940,
+      "sentiment_score": 0.4,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "compliance",
+        "quality",
+        "shipment"
+      ],
+      "record_date": "2026-04-05"
+    },
+    {
+      "record_id": "SENT021",
+      "supplier_id": "SUP018",
+      "platform": "Twitter",
+      "mention_volume": 340,
+      "sentiment_score": 0.5,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "inventory",
+        "cyber",
+        "pricing"
+      ],
+      "record_date": "2026-04-09"
+    },
+    {
+      "record_id": "SENT022",
+      "supplier_id": "SUP017",
+      "platform": "Twitter",
+      "mention_volume": 4164,
+      "sentiment_score": 0.05,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "forecast",
+        "compliance",
+        "shipment"
+      ],
+      "record_date": "2026-04-02"
+    },
+    {
+      "record_id": "SENT023",
+      "supplier_id": "SUP037",
+      "platform": "LinkedIn",
+      "mention_volume": 3112,
+      "sentiment_score": -0.0,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "shipment",
+        "forecast",
+        "delay"
+      ],
+      "record_date": "2026-04-29"
+    },
+    {
+      "record_id": "SENT024",
+      "supplier_id": "SUP008",
+      "platform": "LinkedIn",
+      "mention_volume": 4268,
+      "sentiment_score": 0.15,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "delay",
+        "forecast",
+        "cyber"
+      ],
+      "record_date": "2026-04-08"
+    },
+    {
+      "record_id": "SENT025",
+      "supplier_id": "SUP024",
+      "platform": "IndustryForum",
+      "mention_volume": 1329,
+      "sentiment_score": -0.91,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "shipment",
+        "cyber",
+        "delay"
+      ],
+      "record_date": "2026-04-18"
+    },
+    {
+      "record_id": "SENT026",
+      "supplier_id": "SUP027",
+      "platform": "LinkedIn",
+      "mention_volume": 2736,
+      "sentiment_score": 0.61,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "pricing",
+        "forecast",
+        "inventory"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT027",
+      "supplier_id": "SUP005",
+      "platform": "Reddit",
+      "mention_volume": 1078,
+      "sentiment_score": -0.46,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "quality",
+        "cyber"
+      ],
+      "record_date": "2026-04-26"
+    },
+    {
+      "record_id": "SENT028",
+      "supplier_id": "SUP003",
+      "platform": "IndustryForum",
+      "mention_volume": 664,
+      "sentiment_score": 0.03,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "forecast",
+        "cyber",
+        "shipment"
+      ],
+      "record_date": "2026-04-25"
+    },
+    {
+      "record_id": "SENT029",
+      "supplier_id": "SUP021",
+      "platform": "Twitter",
+      "mention_volume": 4630,
+      "sentiment_score": 0.69,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "forecast",
+        "delay",
+        "shipment"
+      ],
+      "record_date": "2026-04-07"
+    },
+    {
+      "record_id": "SENT030",
+      "supplier_id": "SUP020",
+      "platform": "LinkedIn",
+      "mention_volume": 3900,
+      "sentiment_score": -0.42,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "inventory",
+        "compliance",
+        "pricing"
+      ],
+      "record_date": "2026-04-25"
+    },
+    {
+      "record_id": "SENT031",
+      "supplier_id": "SUP035",
+      "platform": "LinkedIn",
+      "mention_volume": 1333,
+      "sentiment_score": 0.55,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "pricing",
+        "forecast"
+      ],
+      "record_date": "2026-04-08"
+    },
+    {
+      "record_id": "SENT032",
+      "supplier_id": "SUP001",
+      "platform": "Reddit",
+      "mention_volume": 111,
+      "sentiment_score": 0.08,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "cyber",
+        "forecast",
+        "inventory"
+      ],
+      "record_date": "2026-04-24"
+    },
+    {
+      "record_id": "SENT033",
+      "supplier_id": "SUP014",
+      "platform": "LinkedIn",
+      "mention_volume": 3539,
+      "sentiment_score": -0.38,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "delay",
+        "quality"
+      ],
+      "record_date": "2026-04-23"
+    },
+    {
+      "record_id": "SENT034",
+      "supplier_id": "SUP003",
+      "platform": "LinkedIn",
+      "mention_volume": 4357,
+      "sentiment_score": -0.44,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "cyber",
+        "inventory",
+        "shipment"
+      ],
+      "record_date": "2026-04-15"
+    },
+    {
+      "record_id": "SENT035",
+      "supplier_id": "SUP006",
+      "platform": "Twitter",
+      "mention_volume": 4240,
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "shipment",
+        "inventory",
+        "pricing"
+      ],
+      "record_date": "2026-04-03"
+    },
+    {
+      "record_id": "SENT036",
+      "supplier_id": "SUP004",
+      "platform": "IndustryForum",
+      "mention_volume": 1170,
+      "sentiment_score": 0.18,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "pricing",
+        "shipment",
+        "cyber"
+      ],
+      "record_date": "2026-04-28"
+    },
+    {
+      "record_id": "SENT037",
+      "supplier_id": "SUP026",
+      "platform": "Reddit",
+      "mention_volume": 2705,
+      "sentiment_score": -0.37,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "shipment",
+        "quality"
+      ],
+      "record_date": "2026-04-03"
+    },
+    {
+      "record_id": "SENT038",
+      "supplier_id": "SUP009",
+      "platform": "Twitter",
+      "mention_volume": 1373,
+      "sentiment_score": 0.89,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "forecast",
+        "pricing"
+      ],
+      "record_date": "2026-04-15"
+    },
+    {
+      "record_id": "SENT039",
+      "supplier_id": "SUP008",
+      "platform": "Reddit",
+      "mention_volume": 1800,
+      "sentiment_score": -0.37,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "shipment",
+        "pricing"
+      ],
+      "record_date": "2026-04-09"
+    },
+    {
+      "record_id": "SENT040",
+      "supplier_id": "SUP006",
+      "platform": "LinkedIn",
+      "mention_volume": 2592,
+      "sentiment_score": 0.7,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "quality",
+        "shipment"
+      ],
+      "record_date": "2026-04-05"
+    },
+    {
+      "record_id": "SENT041",
+      "supplier_id": "SUP016",
+      "platform": "Reddit",
+      "mention_volume": 3346,
+      "sentiment_score": -0.82,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "inventory",
+        "shipment"
+      ],
+      "record_date": "2026-04-09"
+    },
+    {
+      "record_id": "SENT042",
+      "supplier_id": "SUP012",
+      "platform": "Twitter",
+      "mention_volume": 3412,
+      "sentiment_score": 0.64,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "forecast",
+        "compliance",
+        "inventory"
+      ],
+      "record_date": "2026-04-18"
+    },
+    {
+      "record_id": "SENT043",
+      "supplier_id": "SUP030",
+      "platform": "Twitter",
+      "mention_volume": 1245,
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "cyber"
+      ],
+      "record_date": "2026-04-27"
+    },
+    {
+      "record_id": "SENT044",
+      "supplier_id": "SUP015",
+      "platform": "LinkedIn",
+      "mention_volume": 1723,
+      "sentiment_score": 0.56,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "cyber",
+        "shipment",
+        "inventory"
+      ],
+      "record_date": "2026-04-21"
+    },
+    {
+      "record_id": "SENT045",
+      "supplier_id": "SUP006",
+      "platform": "Reddit",
+      "mention_volume": 714,
+      "sentiment_score": 0.88,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "forecast",
+        "quality"
+      ],
+      "record_date": "2026-04-29"
+    },
+    {
+      "record_id": "SENT046",
+      "supplier_id": "SUP009",
+      "platform": "Twitter",
+      "mention_volume": 2816,
+      "sentiment_score": 0.29,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "pricing"
+      ],
+      "record_date": "2026-04-02"
+    },
+    {
+      "record_id": "SENT047",
+      "supplier_id": "SUP037",
+      "platform": "IndustryForum",
+      "mention_volume": 3335,
+      "sentiment_score": -0.66,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "delay",
+        "pricing"
+      ],
+      "record_date": "2026-04-22"
+    },
+    {
+      "record_id": "SENT048",
+      "supplier_id": "SUP023",
+      "platform": "LinkedIn",
+      "mention_volume": 1633,
+      "sentiment_score": -0.15,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "compliance",
+        "shipment",
+        "pricing"
+      ],
+      "record_date": "2026-04-29"
+    },
+    {
+      "record_id": "SENT049",
+      "supplier_id": "SUP040",
+      "platform": "LinkedIn",
+      "mention_volume": 2517,
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "pricing",
+        "compliance"
+      ],
+      "record_date": "2026-04-16"
+    },
+    {
+      "record_id": "SENT050",
+      "supplier_id": "SUP018",
+      "platform": "IndustryForum",
+      "mention_volume": 1224,
+      "sentiment_score": -0.88,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "cyber",
+        "quality",
+        "inventory"
+      ],
+      "record_date": "2026-04-29"
+    },
+    {
+      "record_id": "SENT051",
+      "supplier_id": "SUP016",
+      "platform": "Twitter",
+      "mention_volume": 3233,
+      "sentiment_score": 0.59,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "inventory",
+        "pricing",
+        "compliance"
+      ],
+      "record_date": "2026-04-26"
+    },
+    {
+      "record_id": "SENT052",
+      "supplier_id": "SUP037",
+      "platform": "Reddit",
+      "mention_volume": 3281,
+      "sentiment_score": -0.03,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "compliance",
+        "quality",
+        "delay"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT053",
+      "supplier_id": "SUP002",
+      "platform": "Reddit",
+      "mention_volume": 579,
+      "sentiment_score": 0.19,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "forecast",
+        "compliance",
+        "shipment"
+      ],
+      "record_date": "2026-04-25"
+    },
+    {
+      "record_id": "SENT054",
+      "supplier_id": "SUP015",
+      "platform": "LinkedIn",
+      "mention_volume": 920,
+      "sentiment_score": 0.17,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "pricing",
+        "inventory",
+        "quality"
+      ],
+      "record_date": "2026-04-09"
+    },
+    {
+      "record_id": "SENT055",
+      "supplier_id": "SUP004",
+      "platform": "LinkedIn",
+      "mention_volume": 4816,
+      "sentiment_score": 0.07,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "cyber",
+        "shipment",
+        "quality"
+      ],
+      "record_date": "2026-04-06"
+    },
+    {
+      "record_id": "SENT056",
+      "supplier_id": "SUP021",
+      "platform": "Reddit",
+      "mention_volume": 4946,
+      "sentiment_score": -0.53,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "inventory",
+        "cyber"
+      ],
+      "record_date": "2026-04-12"
+    },
+    {
+      "record_id": "SENT057",
+      "supplier_id": "SUP037",
+      "platform": "LinkedIn",
+      "mention_volume": 4712,
+      "sentiment_score": 0.9,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "pricing",
+        "cyber",
+        "forecast"
+      ],
+      "record_date": "2026-04-18"
+    },
+    {
+      "record_id": "SENT058",
+      "supplier_id": "SUP032",
+      "platform": "Twitter",
+      "mention_volume": 839,
+      "sentiment_score": -0.38,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "quality",
+        "compliance"
+      ],
+      "record_date": "2026-04-08"
+    },
+    {
+      "record_id": "SENT059",
+      "supplier_id": "SUP031",
+      "platform": "Twitter",
+      "mention_volume": 2817,
+      "sentiment_score": -0.96,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "pricing",
+        "cyber",
+        "quality"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT060",
+      "supplier_id": "SUP021",
+      "platform": "Twitter",
+      "mention_volume": 279,
+      "sentiment_score": 0.43,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "shipment",
+        "compliance",
+        "inventory"
+      ],
+      "record_date": "2026-04-30"
+    },
+    {
+      "record_id": "SENT061",
+      "supplier_id": "SUP008",
+      "platform": "Reddit",
+      "mention_volume": 694,
+      "sentiment_score": -0.72,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "inventory",
+        "forecast",
+        "cyber"
+      ],
+      "record_date": "2026-04-13"
+    },
+    {
+      "record_id": "SENT062",
+      "supplier_id": "SUP022",
+      "platform": "Reddit",
+      "mention_volume": 2742,
+      "sentiment_score": 0.17,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "shipment",
+        "quality",
+        "inventory"
+      ],
+      "record_date": "2026-04-14"
+    },
+    {
+      "record_id": "SENT063",
+      "supplier_id": "SUP032",
+      "platform": "Reddit",
+      "mention_volume": 1527,
+      "sentiment_score": 0.58,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "inventory",
+        "quality",
+        "forecast"
+      ],
+      "record_date": "2026-04-19"
+    },
+    {
+      "record_id": "SENT064",
+      "supplier_id": "SUP025",
+      "platform": "Reddit",
+      "mention_volume": 2512,
+      "sentiment_score": 0.63,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "shipment",
+        "quality",
+        "inventory"
+      ],
+      "record_date": "2026-04-01"
+    },
+    {
+      "record_id": "SENT065",
+      "supplier_id": "SUP037",
+      "platform": "IndustryForum",
+      "mention_volume": 4748,
+      "sentiment_score": 0.9,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "quality",
+        "compliance"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT066",
+      "supplier_id": "SUP040",
+      "platform": "LinkedIn",
+      "mention_volume": 4732,
+      "sentiment_score": 0.84,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "pricing",
+        "forecast"
+      ],
+      "record_date": "2026-04-11"
+    },
+    {
+      "record_id": "SENT067",
+      "supplier_id": "SUP016",
+      "platform": "Reddit",
+      "mention_volume": 2717,
+      "sentiment_score": 0.49,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "shipment",
+        "inventory",
+        "delay"
+      ],
+      "record_date": "2026-04-27"
+    },
+    {
+      "record_id": "SENT068",
+      "supplier_id": "SUP022",
+      "platform": "IndustryForum",
+      "mention_volume": 193,
+      "sentiment_score": 0.42,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "compliance",
+        "quality",
+        "cyber"
+      ],
+      "record_date": "2026-04-23"
+    },
+    {
+      "record_id": "SENT069",
+      "supplier_id": "SUP017",
+      "platform": "Twitter",
+      "mention_volume": 110,
+      "sentiment_score": -0.86,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "pricing",
+        "cyber"
+      ],
+      "record_date": "2026-04-24"
+    },
+    {
+      "record_id": "SENT070",
+      "supplier_id": "SUP011",
+      "platform": "IndustryForum",
+      "mention_volume": 4139,
+      "sentiment_score": -0.16,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "cyber",
+        "shipment",
+        "compliance"
+      ],
+      "record_date": "2026-04-13"
+    },
+    {
+      "record_id": "SENT071",
+      "supplier_id": "SUP031",
+      "platform": "LinkedIn",
+      "mention_volume": 1432,
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "delay",
+        "cyber"
+      ],
+      "record_date": "2026-04-10"
+    },
+    {
+      "record_id": "SENT072",
+      "supplier_id": "SUP017",
+      "platform": "Twitter",
+      "mention_volume": 707,
+      "sentiment_score": -0.96,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "inventory",
+        "quality",
+        "pricing"
+      ],
+      "record_date": "2026-04-06"
+    },
+    {
+      "record_id": "SENT073",
+      "supplier_id": "SUP036",
+      "platform": "Twitter",
+      "mention_volume": 2868,
+      "sentiment_score": 0.46,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "forecast",
+        "inventory",
+        "delay"
+      ],
+      "record_date": "2026-04-14"
+    },
+    {
+      "record_id": "SENT074",
+      "supplier_id": "SUP011",
+      "platform": "IndustryForum",
+      "mention_volume": 1386,
+      "sentiment_score": 0.88,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "forecast",
+        "shipment"
+      ],
+      "record_date": "2026-04-07"
+    },
+    {
+      "record_id": "SENT075",
+      "supplier_id": "SUP027",
+      "platform": "Reddit",
+      "mention_volume": 2406,
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "compliance",
+        "quality",
+        "delay"
+      ],
+      "record_date": "2026-04-02"
+    },
+    {
+      "record_id": "SENT076",
+      "supplier_id": "SUP036",
+      "platform": "IndustryForum",
+      "mention_volume": 1358,
+      "sentiment_score": -0.21,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "delay",
+        "shipment",
+        "forecast"
+      ],
+      "record_date": "2026-04-14"
+    },
+    {
+      "record_id": "SENT077",
+      "supplier_id": "SUP039",
+      "platform": "IndustryForum",
+      "mention_volume": 1735,
+      "sentiment_score": -0.82,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "forecast"
+      ],
+      "record_date": "2026-04-06"
+    },
+    {
+      "record_id": "SENT078",
+      "supplier_id": "SUP006",
+      "platform": "IndustryForum",
+      "mention_volume": 1046,
+      "sentiment_score": 0.28,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "compliance",
+        "cyber",
+        "pricing"
+      ],
+      "record_date": "2026-04-16"
+    },
+    {
+      "record_id": "SENT079",
+      "supplier_id": "SUP017",
+      "platform": "Twitter",
+      "mention_volume": 4557,
+      "sentiment_score": -0.02,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "cyber",
+        "quality",
+        "shipment"
+      ],
+      "record_date": "2026-04-29"
+    },
+    {
+      "record_id": "SENT080",
+      "supplier_id": "SUP012",
+      "platform": "IndustryForum",
+      "mention_volume": 465,
+      "sentiment_score": -0.24,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "compliance",
+        "pricing",
+        "cyber"
+      ],
+      "record_date": "2026-04-09"
+    },
+    {
+      "record_id": "SENT081",
+      "supplier_id": "SUP018",
+      "platform": "Twitter",
+      "mention_volume": 1338,
+      "sentiment_score": -0.55,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "inventory"
+      ],
+      "record_date": "2026-04-12"
+    },
+    {
+      "record_id": "SENT082",
+      "supplier_id": "SUP027",
+      "platform": "LinkedIn",
+      "mention_volume": 4635,
+      "sentiment_score": 0.62,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "delay",
+        "cyber",
+        "pricing"
+      ],
+      "record_date": "2026-04-27"
+    },
+    {
+      "record_id": "SENT083",
+      "supplier_id": "SUP035",
+      "platform": "IndustryForum",
+      "mention_volume": 4791,
+      "sentiment_score": 0.05,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "pricing",
+        "forecast",
+        "shipment"
+      ],
+      "record_date": "2026-04-03"
+    },
+    {
+      "record_id": "SENT084",
+      "supplier_id": "SUP003",
+      "platform": "LinkedIn",
+      "mention_volume": 1085,
+      "sentiment_score": -0.21,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "quality",
+        "cyber"
+      ],
+      "record_date": "2026-04-07"
+    },
+    {
+      "record_id": "SENT085",
+      "supplier_id": "SUP009",
+      "platform": "Twitter",
+      "mention_volume": 3568,
+      "sentiment_score": 0.62,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "inventory",
+        "pricing"
+      ],
+      "record_date": "2026-04-07"
+    },
+    {
+      "record_id": "SENT086",
+      "supplier_id": "SUP010",
+      "platform": "Reddit",
+      "mention_volume": 2719,
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "quality",
+        "delay",
+        "pricing"
+      ],
+      "record_date": "2026-04-18"
+    },
+    {
+      "record_id": "SENT087",
+      "supplier_id": "SUP021",
+      "platform": "Reddit",
+      "mention_volume": 4357,
+      "sentiment_score": -0.21,
+      "sentiment_label": "negative",
+      "top_keywords": [
+        "forecast",
+        "cyber",
+        "delay"
+      ],
+      "record_date": "2026-04-26"
+    },
+    {
+      "record_id": "SENT088",
+      "supplier_id": "SUP038",
+      "platform": "IndustryForum",
+      "mention_volume": 1021,
+      "sentiment_score": 0.4,
+      "sentiment_label": "positive",
+      "top_keywords": [
+        "cyber",
+        "quality",
+        "forecast"
+      ],
+      "record_date": "2026-04-19"
+    },
+    {
+      "record_id": "SENT089",
+      "supplier_id": "SUP007",
+      "platform": "Twitter",
+      "mention_volume": 4709,
+      "sentiment_score": 0.18,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "quality",
+        "cyber",
+        "shipment"
+      ],
+      "record_date": "2026-04-28"
+    },
+    {
+      "record_id": "SENT090",
+      "supplier_id": "SUP023",
+      "platform": "IndustryForum",
+      "mention_volume": 2263,
+      "sentiment_score": 0.07,
+      "sentiment_label": "neutral",
+      "top_keywords": [
+        "cyber",
+        "inventory",
+        "pricing"
+      ],
+      "record_date": "2026-04-19"
+    }
+  ]

@@ -1,0 +1,563 @@
+[
+    {
+      "weather_event_id": "WEA001",
+      "region": "South Asia",
+      "country": "India",
+      "risk_type": "storm",
+      "risk_level": "critical",
+      "expected_duration_days": 1,
+      "predicted_supply_impact": 23,
+      "affected_suppliers": [
+        "SUP026",
+        "SUP010"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA002",
+      "region": "East Asia",
+      "country": "China",
+      "risk_type": "flood",
+      "risk_level": "critical",
+      "expected_duration_days": 6,
+      "predicted_supply_impact": 89,
+      "affected_suppliers": [
+        "SUP004"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA003",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "risk_type": "drought",
+      "risk_level": "high",
+      "expected_duration_days": 1,
+      "predicted_supply_impact": 44,
+      "affected_suppliers": [
+        "SUP020",
+        "SUP018"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA004",
+      "region": "North America",
+      "country": "USA",
+      "risk_type": "heatwave",
+      "risk_level": "low",
+      "expected_duration_days": 14,
+      "predicted_supply_impact": 30,
+      "affected_suppliers": [
+        "SUP020"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA005",
+      "region": "Europe",
+      "country": "Germany",
+      "risk_type": "drought",
+      "risk_level": "high",
+      "expected_duration_days": 12,
+      "predicted_supply_impact": 54,
+      "affected_suppliers": [
+        "SUP006",
+        "SUP013",
+        "SUP029"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA006",
+      "region": "North America",
+      "country": "Mexico",
+      "risk_type": "earthquake",
+      "risk_level": "critical",
+      "expected_duration_days": 13,
+      "predicted_supply_impact": 67,
+      "affected_suppliers": [
+        "SUP004",
+        "SUP033"
+      ],
+      "forecast_date": "2026-05-03"
+    },
+    {
+      "weather_event_id": "WEA007",
+      "region": "Southeast Asia",
+      "country": "Indonesia",
+      "risk_type": "flood",
+      "risk_level": "high",
+      "expected_duration_days": 12,
+      "predicted_supply_impact": 65,
+      "affected_suppliers": [
+        "SUP009",
+        "SUP034"
+      ],
+      "forecast_date": "2026-05-01"
+    },
+    {
+      "weather_event_id": "WEA008",
+      "region": "Southeast Asia",
+      "country": "Thailand",
+      "risk_type": "typhoon",
+      "risk_level": "medium",
+      "expected_duration_days": 14,
+      "predicted_supply_impact": 26,
+      "affected_suppliers": [
+        "SUP016"
+      ],
+      "forecast_date": "2026-05-01"
+    },
+    {
+      "weather_event_id": "WEA009",
+      "region": "South America",
+      "country": "Brazil",
+      "risk_type": "earthquake",
+      "risk_level": "low",
+      "expected_duration_days": 6,
+      "predicted_supply_impact": 91,
+      "affected_suppliers": [
+        "SUP018"
+      ],
+      "forecast_date": "2026-05-06"
+    },
+    {
+      "weather_event_id": "WEA010",
+      "region": "East Asia",
+      "country": "South Korea",
+      "risk_type": "earthquake",
+      "risk_level": "critical",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 16,
+      "affected_suppliers": [
+        "SUP002",
+        "SUP016",
+        "SUP024"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA011",
+      "region": "South Asia",
+      "country": "India",
+      "risk_type": "storm",
+      "risk_level": "critical",
+      "expected_duration_days": 3,
+      "predicted_supply_impact": 61,
+      "affected_suppliers": [
+        "SUP036",
+        "SUP023",
+        "SUP011"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA012",
+      "region": "East Asia",
+      "country": "China",
+      "risk_type": "heatwave",
+      "risk_level": "low",
+      "expected_duration_days": 5,
+      "predicted_supply_impact": 4,
+      "affected_suppliers": [
+        "SUP004",
+        "SUP011"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA013",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "risk_type": "typhoon",
+      "risk_level": "medium",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 27,
+      "affected_suppliers": [
+        "SUP027",
+        "SUP033"
+      ],
+      "forecast_date": "2026-05-01"
+    },
+    {
+      "weather_event_id": "WEA014",
+      "region": "North America",
+      "country": "USA",
+      "risk_type": "heatwave",
+      "risk_level": "low",
+      "expected_duration_days": 8,
+      "predicted_supply_impact": 17,
+      "affected_suppliers": [
+        "SUP012",
+        "SUP039",
+        "SUP001"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA015",
+      "region": "Europe",
+      "country": "Germany",
+      "risk_type": "drought",
+      "risk_level": "high",
+      "expected_duration_days": 12,
+      "predicted_supply_impact": 91,
+      "affected_suppliers": [
+        "SUP018",
+        "SUP028",
+        "SUP025"
+      ],
+      "forecast_date": "2026-05-06"
+    },
+    {
+      "weather_event_id": "WEA016",
+      "region": "North America",
+      "country": "Mexico",
+      "risk_type": "earthquake",
+      "risk_level": "high",
+      "expected_duration_days": 4,
+      "predicted_supply_impact": 60,
+      "affected_suppliers": [
+        "SUP034",
+        "SUP040"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA017",
+      "region": "Southeast Asia",
+      "country": "Indonesia",
+      "risk_type": "storm",
+      "risk_level": "low",
+      "expected_duration_days": 1,
+      "predicted_supply_impact": 66,
+      "affected_suppliers": [
+        "SUP024",
+        "SUP036",
+        "SUP039"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA018",
+      "region": "Southeast Asia",
+      "country": "Thailand",
+      "risk_type": "drought",
+      "risk_level": "low",
+      "expected_duration_days": 8,
+      "predicted_supply_impact": 9,
+      "affected_suppliers": [
+        "SUP018",
+        "SUP021"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA019",
+      "region": "South America",
+      "country": "Brazil",
+      "risk_type": "drought",
+      "risk_level": "high",
+      "expected_duration_days": 4,
+      "predicted_supply_impact": 20,
+      "affected_suppliers": [
+        "SUP016",
+        "SUP004",
+        "SUP039"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA020",
+      "region": "East Asia",
+      "country": "South Korea",
+      "risk_type": "heatwave",
+      "risk_level": "high",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 18,
+      "affected_suppliers": [
+        "SUP002",
+        "SUP032",
+        "SUP019"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA021",
+      "region": "South Asia",
+      "country": "India",
+      "risk_type": "earthquake",
+      "risk_level": "critical",
+      "expected_duration_days": 7,
+      "predicted_supply_impact": 95,
+      "affected_suppliers": [
+        "SUP038"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA022",
+      "region": "East Asia",
+      "country": "China",
+      "risk_type": "drought",
+      "risk_level": "medium",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 69,
+      "affected_suppliers": [
+        "SUP031",
+        "SUP023",
+        "SUP033"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA023",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "risk_type": "typhoon",
+      "risk_level": "medium",
+      "expected_duration_days": 5,
+      "predicted_supply_impact": 13,
+      "affected_suppliers": [
+        "SUP009",
+        "SUP017"
+      ],
+      "forecast_date": "2026-05-03"
+    },
+    {
+      "weather_event_id": "WEA024",
+      "region": "North America",
+      "country": "USA",
+      "risk_type": "heatwave",
+      "risk_level": "high",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 12,
+      "affected_suppliers": [
+        "SUP023"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA025",
+      "region": "Europe",
+      "country": "Germany",
+      "risk_type": "heatwave",
+      "risk_level": "high",
+      "expected_duration_days": 7,
+      "predicted_supply_impact": 43,
+      "affected_suppliers": [
+        "SUP017",
+        "SUP038"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA026",
+      "region": "North America",
+      "country": "Mexico",
+      "risk_type": "earthquake",
+      "risk_level": "low",
+      "expected_duration_days": 8,
+      "predicted_supply_impact": 7,
+      "affected_suppliers": [
+        "SUP038",
+        "SUP040",
+        "SUP005"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA027",
+      "region": "Southeast Asia",
+      "country": "Indonesia",
+      "risk_type": "typhoon",
+      "risk_level": "low",
+      "expected_duration_days": 14,
+      "predicted_supply_impact": 88,
+      "affected_suppliers": [
+        "SUP034",
+        "SUP020"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA028",
+      "region": "Southeast Asia",
+      "country": "Thailand",
+      "risk_type": "flood",
+      "risk_level": "medium",
+      "expected_duration_days": 3,
+      "predicted_supply_impact": 26,
+      "affected_suppliers": [
+        "SUP027",
+        "SUP037"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA029",
+      "region": "South America",
+      "country": "Brazil",
+      "risk_type": "typhoon",
+      "risk_level": "high",
+      "expected_duration_days": 14,
+      "predicted_supply_impact": 92,
+      "affected_suppliers": [
+        "SUP006"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA030",
+      "region": "East Asia",
+      "country": "South Korea",
+      "risk_type": "drought",
+      "risk_level": "medium",
+      "expected_duration_days": 6,
+      "predicted_supply_impact": 82,
+      "affected_suppliers": [
+        "SUP001"
+      ],
+      "forecast_date": "2026-05-08"
+    },
+    {
+      "weather_event_id": "WEA031",
+      "region": "South Asia",
+      "country": "India",
+      "risk_type": "drought",
+      "risk_level": "medium",
+      "expected_duration_days": 13,
+      "predicted_supply_impact": 100,
+      "affected_suppliers": [
+        "SUP037"
+      ],
+      "forecast_date": "2026-05-03"
+    },
+    {
+      "weather_event_id": "WEA032",
+      "region": "East Asia",
+      "country": "China",
+      "risk_type": "earthquake",
+      "risk_level": "low",
+      "expected_duration_days": 3,
+      "predicted_supply_impact": 79,
+      "affected_suppliers": [
+        "SUP028",
+        "SUP026"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA033",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "risk_type": "earthquake",
+      "risk_level": "critical",
+      "expected_duration_days": 1,
+      "predicted_supply_impact": 5,
+      "affected_suppliers": [
+        "SUP013",
+        "SUP024",
+        "SUP001"
+      ],
+      "forecast_date": "2026-05-06"
+    },
+    {
+      "weather_event_id": "WEA034",
+      "region": "North America",
+      "country": "USA",
+      "risk_type": "storm",
+      "risk_level": "medium",
+      "expected_duration_days": 1,
+      "predicted_supply_impact": 87,
+      "affected_suppliers": [
+        "SUP016"
+      ],
+      "forecast_date": "2026-05-04"
+    },
+    {
+      "weather_event_id": "WEA035",
+      "region": "Europe",
+      "country": "Germany",
+      "risk_type": "heatwave",
+      "risk_level": "high",
+      "expected_duration_days": 5,
+      "predicted_supply_impact": 17,
+      "affected_suppliers": [
+        "SUP025"
+      ],
+      "forecast_date": "2026-05-05"
+    },
+    {
+      "weather_event_id": "WEA036",
+      "region": "North America",
+      "country": "Mexico",
+      "risk_type": "typhoon",
+      "risk_level": "low",
+      "expected_duration_days": 14,
+      "predicted_supply_impact": 6,
+      "affected_suppliers": [
+        "SUP019",
+        "SUP030"
+      ],
+      "forecast_date": "2026-05-06"
+    },
+    {
+      "weather_event_id": "WEA037",
+      "region": "Southeast Asia",
+      "country": "Indonesia",
+      "risk_type": "earthquake",
+      "risk_level": "medium",
+      "expected_duration_days": 6,
+      "predicted_supply_impact": 63,
+      "affected_suppliers": [
+        "SUP013",
+        "SUP011"
+      ],
+      "forecast_date": "2026-05-07"
+    },
+    {
+      "weather_event_id": "WEA038",
+      "region": "Southeast Asia",
+      "country": "Thailand",
+      "risk_type": "flood",
+      "risk_level": "medium",
+      "expected_duration_days": 4,
+      "predicted_supply_impact": 94,
+      "affected_suppliers": [
+        "SUP014"
+      ],
+      "forecast_date": "2026-05-01"
+    },
+    {
+      "weather_event_id": "WEA039",
+      "region": "South America",
+      "country": "Brazil",
+      "risk_type": "storm",
+      "risk_level": "medium",
+      "expected_duration_days": 2,
+      "predicted_supply_impact": 47,
+      "affected_suppliers": [
+        "SUP003",
+        "SUP025",
+        "SUP017"
+      ],
+      "forecast_date": "2026-05-01"
+    },
+    {
+      "weather_event_id": "WEA040",
+      "region": "East Asia",
+      "country": "South Korea",
+      "risk_type": "storm",
+      "risk_level": "low",
+      "expected_duration_days": 11,
+      "predicted_supply_impact": 14,
+      "affected_suppliers": [
+        "SUP002",
+        "SUP004",
+        "SUP008"
+      ],
+      "forecast_date": "2026-05-07"
+    }
+  ]

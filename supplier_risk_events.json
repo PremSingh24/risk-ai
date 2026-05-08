@@ -1,0 +1,502 @@
+[
+    {
+      "event_id": "EVT001",
+      "supplier_id": "SUP015",
+      "event_type": "factory_shutdown",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 51,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT002",
+      "supplier_id": "SUP038",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 4,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT003",
+      "supplier_id": "SUP007",
+      "event_type": "cyber_attack",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 11,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT004",
+      "supplier_id": "SUP010",
+      "event_type": "port_delay",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 44,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT005",
+      "supplier_id": "SUP014",
+      "event_type": "factory_shutdown",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 61,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT006",
+      "supplier_id": "SUP029",
+      "event_type": "factory_shutdown",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 9,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT007",
+      "supplier_id": "SUP003",
+      "event_type": "labor_strike",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 44,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT008",
+      "supplier_id": "SUP011",
+      "event_type": "financial_distress",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 71,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-03"
+    },
+    {
+      "event_id": "EVT009",
+      "supplier_id": "SUP022",
+      "event_type": "geopolitical_tension",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 30,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT010",
+      "supplier_id": "SUP012",
+      "event_type": "compliance_issue",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 51,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-01"
+    },
+    {
+      "event_id": "EVT011",
+      "supplier_id": "SUP040",
+      "event_type": "financial_distress",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 76,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT012",
+      "supplier_id": "SUP025",
+      "event_type": "weather_disruption",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 27,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT013",
+      "supplier_id": "SUP005",
+      "event_type": "labor_strike",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 47,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-06"
+    },
+    {
+      "event_id": "EVT014",
+      "supplier_id": "SUP013",
+      "event_type": "factory_shutdown",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 34,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT015",
+      "supplier_id": "SUP034",
+      "event_type": "port_delay",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 79,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT016",
+      "supplier_id": "SUP038",
+      "event_type": "labor_strike",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 46,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT017",
+      "supplier_id": "SUP040",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 79,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT018",
+      "supplier_id": "SUP009",
+      "event_type": "port_delay",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 31,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT019",
+      "supplier_id": "SUP008",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 89,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-03"
+    },
+    {
+      "event_id": "EVT020",
+      "supplier_id": "SUP033",
+      "event_type": "geopolitical_tension",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 77,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-03"
+    },
+    {
+      "event_id": "EVT021",
+      "supplier_id": "SUP037",
+      "event_type": "geopolitical_tension",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 24,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT022",
+      "supplier_id": "SUP035",
+      "event_type": "compliance_issue",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 63,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT023",
+      "supplier_id": "SUP009",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 58,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-01"
+    },
+    {
+      "event_id": "EVT024",
+      "supplier_id": "SUP023",
+      "event_type": "weather_disruption",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 18,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-04"
+    },
+    {
+      "event_id": "EVT025",
+      "supplier_id": "SUP025",
+      "event_type": "factory_shutdown",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 88,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT026",
+      "supplier_id": "SUP027",
+      "event_type": "factory_shutdown",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 22,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT027",
+      "supplier_id": "SUP037",
+      "event_type": "weather_disruption",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 38,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-01"
+    },
+    {
+      "event_id": "EVT028",
+      "supplier_id": "SUP018",
+      "event_type": "financial_distress",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 22,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT029",
+      "supplier_id": "SUP037",
+      "event_type": "factory_shutdown",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 74,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT030",
+      "supplier_id": "SUP018",
+      "event_type": "port_delay",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 98,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT031",
+      "supplier_id": "SUP035",
+      "event_type": "financial_distress",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 14,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-04"
+    },
+    {
+      "event_id": "EVT032",
+      "supplier_id": "SUP020",
+      "event_type": "weather_disruption",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 34,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-06"
+    },
+    {
+      "event_id": "EVT033",
+      "supplier_id": "SUP006",
+      "event_type": "factory_shutdown",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 100,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-04"
+    },
+    {
+      "event_id": "EVT034",
+      "supplier_id": "SUP014",
+      "event_type": "port_delay",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 22,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-03"
+    },
+    {
+      "event_id": "EVT035",
+      "supplier_id": "SUP014",
+      "event_type": "financial_distress",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 73,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-06"
+    },
+    {
+      "event_id": "EVT036",
+      "supplier_id": "SUP035",
+      "event_type": "cyber_attack",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 42,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT037",
+      "supplier_id": "SUP019",
+      "event_type": "cyber_attack",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 18,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT038",
+      "supplier_id": "SUP004",
+      "event_type": "cyber_attack",
+      "severity": "medium",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 90,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-03"
+    },
+    {
+      "event_id": "EVT039",
+      "supplier_id": "SUP016",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 32,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT040",
+      "supplier_id": "SUP032",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 81,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT041",
+      "supplier_id": "SUP025",
+      "event_type": "factory_shutdown",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 82,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT042",
+      "supplier_id": "SUP026",
+      "event_type": "cyber_attack",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 59,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT043",
+      "supplier_id": "SUP021",
+      "event_type": "weather_disruption",
+      "severity": "low",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 94,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-08"
+    },
+    {
+      "event_id": "EVT044",
+      "supplier_id": "SUP023",
+      "event_type": "labor_strike",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 28,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT045",
+      "supplier_id": "SUP014",
+      "event_type": "factory_shutdown",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 42,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT046",
+      "supplier_id": "SUP022",
+      "event_type": "compliance_issue",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 44,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-01"
+    },
+    {
+      "event_id": "EVT047",
+      "supplier_id": "SUP003",
+      "event_type": "labor_strike",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 3,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-02"
+    },
+    {
+      "event_id": "EVT048",
+      "supplier_id": "SUP011",
+      "event_type": "factory_shutdown",
+      "severity": "critical",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 1,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-07"
+    },
+    {
+      "event_id": "EVT049",
+      "supplier_id": "SUP013",
+      "event_type": "compliance_issue",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 21,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-05"
+    },
+    {
+      "event_id": "EVT050",
+      "supplier_id": "SUP006",
+      "event_type": "port_delay",
+      "severity": "high",
+      "description": "Operational disruption impacted supplier performance and logistics timelines.",
+      "predicted_impact_score": 11,
+      "recommended_action": "Increase backup sourcing and monitor regional supplier capacity.",
+      "event_date": "2026-05-06"
+    }
+  ]
